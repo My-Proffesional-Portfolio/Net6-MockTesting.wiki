@@ -2,9 +2,9 @@
 
 ### There are 3 entities wich we were working here
 
--Products
--Employees
--Suppliers
+* -Products
+* -Employees
+* -Suppliers
 
 In **Products **tests we are working directly with the DbContext object, so we need Moq.EntityFrameworkCore for this approach
 In **Employees **testing we are using Repository pattern, those methods are synchronous
